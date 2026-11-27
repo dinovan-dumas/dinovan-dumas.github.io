@@ -10,12 +10,9 @@ a{color:inherit;text-decoration:none}
 img{max-width:100%;display:block}
 
 /* Topo */
-.masthead{max-width:72rem;margin:0 auto;padding:3rem 1.25rem 2.2rem;display:flex;justify-content:center}
-.logo{display:flex;align-items:center;gap:1.4rem;color:var(--tinta)}
-.simbolo{width:112px;height:auto}
-.logo-txt{display:flex;flex-direction:column}
-.logo-a{font:500 .95rem/1 var(--sans);letter-spacing:.48em;text-transform:uppercase;color:var(--tinta)}
-.logo-b{font:300 clamp(2.8rem,6vw,3.8rem)/1 var(--display);letter-spacing:.01em;margin-top:.4rem}
+.masthead{max-width:72rem;margin:0 auto;padding:2.5rem 1.25rem 2rem;display:flex;justify-content:center}
+.logo{display:block;color:var(--tinta)}
+.selo{display:block;width:170px;height:170px}
 .faixa{max-width:72rem;margin:0 auto;border-top:1px solid var(--linha)}
 .menu{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 2.2rem;padding:1.2rem 1.25rem;border-bottom:1px solid var(--linha);font:500 .74rem var(--sans);letter-spacing:.14em;text-transform:uppercase}
 .menu a{color:var(--texto);transition:color .2s}
@@ -96,8 +93,7 @@ img{max-width:100%;display:block}
 }
 @media (max-width:760px){
   .masthead{padding-top:2.2rem}
-  .simbolo{width:78px}
-  .logo{gap:1rem}
+  .selo{width:140px;height:140px}
   .cards{grid-template-columns:1fr}
   .menu{gap:.3rem 1.2rem;font-size:.68rem}
 }
