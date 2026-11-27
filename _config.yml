@@ -4,7 +4,7 @@ foto: /assets/img/dinovan.jpg
 description: Coluna e ensaios de Dinovan Dumas sobre direito, sociedade, gestão e os bastidores da advocacia.
 lang: pt-BR
 timezone: America/Sao_Paulo
-url: "https://dinovan-dumas.github.io"
+url: "https://aoutramargem.com.br"
 baseurl: ""
 permalink: /:year/:title/
 markdown: kramdown
