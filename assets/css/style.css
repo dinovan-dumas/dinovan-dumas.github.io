@@ -1,15 +1,15 @@
 :root{
-  --papel:#f6f2ea; --tinta:#161513; --suave:#6b665e; --linha:#ddd6c9; --acento:#8a5a2b;
+  --papel:#17110d; --tinta:#ece1cd; --suave:#a59580; --linha:#33281f; --acento:#d9a352;
   --serif:"Source Serif 4",Georgia,serif; --display:"Cormorant Garamond",Georgia,serif; --sans:Inter,system-ui,sans-serif;
+  color-scheme:dark;
 }
-@media (prefers-color-scheme:dark){:root{--papel:#141311;--tinta:#ece6db;--suave:#9b9488;--linha:#2e2b27;--acento:#c99a63}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--papel);color:var(--tinta);font:400 1.125rem/1.7 var(--serif);text-rendering:optimizeLegibility}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse 70rem 38rem at 50% -8rem,rgba(217,163,82,.16),rgba(217,163,82,.05) 45%,transparent 70%) no-repeat,var(--papel);color:var(--tinta);font:400 1.125rem/1.7 var(--serif);text-rendering:optimizeLegibility}
 a{color:inherit}
 main{max-width:44rem;margin:0 auto;padding:0 1.25rem 5rem}
 .topo{max-width:64rem;margin:0 auto;padding:1.75rem 1.25rem;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-bottom:1px solid var(--linha)}
-.marca{font:600 1.6rem/1 var(--display);text-decoration:none;letter-spacing:.01em}
+.marca{font:italic 500 1.75rem/1 var(--display);color:var(--acento);text-decoration:none;letter-spacing:.01em}
 .topo nav{display:flex;gap:1.5rem;font:500 .78rem var(--sans);text-transform:uppercase;letter-spacing:.14em}
 .topo nav a{text-decoration:none;color:var(--suave)}
 .topo nav a:hover{color:var(--tinta)}
@@ -46,3 +46,7 @@ main{max-width:44rem;margin:0 auto;padding:0 1.25rem 5rem}
 .mais h2{font:500 .74rem var(--sans);text-transform:uppercase;letter-spacing:.14em;color:var(--suave);margin:1.5rem 0 0}
 .rodape{max-width:64rem;margin:0 auto;padding:2rem 1.25rem;display:flex;justify-content:space-between;border-top:1px solid var(--linha);font:400 .8rem var(--sans);color:var(--suave)}
 @media (max-width:520px){.topo{flex-direction:column;gap:.75rem}.abertura{padding:3rem 0 2rem}}
+::selection{background:rgba(217,163,82,.35)}
+.abertura h1{text-shadow:0 0 40px rgba(217,163,82,.12)}
+.corpo a{color:var(--acento)}
+.mais{border-top-color:var(--acento)}
