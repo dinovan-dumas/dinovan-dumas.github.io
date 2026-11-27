@@ -18,7 +18,7 @@ content:
         label: Eixo
         type: select
         options:
-          values: [Visão de Mundo, Direito Aplicado, Gestão e Liderança, Bastidores]
+          values: [Visão de Mundo, "Direito, Gestão e Liderança"]
       - { name: resumo, label: Resumo (aparece na lista), type: text }
       - { name: imagem, label: Imagem de capa (fica em preto e branco), type: image }
       - { name: body, label: Texto, type: rich-text }

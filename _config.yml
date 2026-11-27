@@ -13,7 +13,5 @@ plugins:
   - jekyll-sitemap
 eixos:
   - Visão de Mundo
-  - Direito Aplicado
-  - Gestão e Liderança
-  - Bastidores
+  - Direito, Gestão e Liderança
 exclude: [README.md, .pages.yml]
