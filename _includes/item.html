@@ -1,0 +1,5 @@
+<a class="item" href="{{ include.p.url | relative_url }}">
+  <span class="item-meta">{% if include.p.eixo %}{{ include.p.eixo }} · {% endif %}{% include data.html d=include.p.date %}</span>
+  <span class="item-titulo">{{ include.p.title }}</span>
+  <span class="item-resumo">{% if include.p.resumo %}{{ include.p.resumo }}{% else %}{{ include.p.excerpt | strip_html | truncatewords: 32 }}{% endif %}</span>
+</a>

@@ -1,0 +1,33 @@
+media:
+  input: assets/img
+  output: /assets/img
+content:
+  - name: posts
+    label: Textos
+    type: collection
+    path: _posts
+    view:
+      fields: [title, eixo, date]
+    filename: "{year}-{month}-{day}-{primary}.md"
+    fields:
+      - { name: layout, type: string, hidden: true, default: post }
+      - { name: title, label: Título, type: string, required: true }
+      - { name: subtitulo, label: Subtítulo, type: string }
+      - { name: date, label: Data, type: date }
+      - name: eixo
+        label: Eixo
+        type: select
+        options:
+          values: [Visão de Mundo, Direito Aplicado, Gestão e Liderança, Bastidores]
+      - { name: resumo, label: Resumo (aparece na lista), type: text }
+      - { name: imagem, label: Imagem de capa (fica em preto e branco), type: image }
+      - { name: body, label: Texto, type: rich-text }
+  - name: sobre
+    label: Página Sobre
+    type: file
+    path: sobre.md
+    fields:
+      - { name: layout, type: string, hidden: true, default: pagina }
+      - { name: title, type: string, hidden: true, default: Sobre }
+      - { name: permalink, type: string, hidden: true, default: /sobre/ }
+      - { name: body, label: Texto, type: rich-text }

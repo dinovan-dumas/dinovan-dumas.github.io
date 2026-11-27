@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<section class="abertura">
+  <p class="sobretitulo">Coluna e ensaios de Dinovan Dumas</p>
+  <h1>Direito, sociedade e gestão vistos da outra margem.</h1>
+</section>
+{% if site.posts.size > 0 %}
+{% assign d = site.posts.first %}
+<a class="destaque" href="{{ d.url | relative_url }}">
+  <span class="item-meta">{% if d.eixo %}{{ d.eixo }} · {% endif %}{% include data.html d=d.date %}</span>
+  <span class="destaque-titulo">{{ d.title }}</span>
+  <span class="item-resumo">{% if d.resumo %}{{ d.resumo }}{% else %}{{ d.excerpt | strip_html | truncatewords: 45 }}{% endif %}</span>
+  <span class="ler">Ler o texto</span>
+</a>
+<section class="lista">
+  {% for p in site.posts offset: 1 limit: 8 %}{% include item.html p=p %}{% endfor %}
+</section>
+{% else %}
+<p class="vazio">Os primeiros textos chegam em breve.</p>
+{% endif %}

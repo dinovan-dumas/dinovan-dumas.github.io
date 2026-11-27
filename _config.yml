@@ -1,0 +1,19 @@
+title: A Outra Margem
+author: Dinovan Dumas
+description: Coluna e ensaios de Dinovan Dumas sobre direito, sociedade, gestão e os bastidores da advocacia.
+lang: pt-BR
+timezone: America/Sao_Paulo
+url: "https://dinovan-dumas.github.io"
+baseurl: ""
+permalink: /:year/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+eixos:
+  - Visão de Mundo
+  - Direito Aplicado
+  - Gestão e Liderança
+  - Bastidores
+exclude: [README.md, .pages.yml]

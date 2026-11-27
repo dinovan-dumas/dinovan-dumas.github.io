@@ -1,0 +1,16 @@
+---
+layout: default
+title: Textos
+permalink: /textos/
+---
+<section class="abertura curta"><h1>Textos</h1></section>
+{% for eixo in site.eixos %}
+{% assign ps = site.posts | where: "eixo", eixo %}
+{% if ps.size > 0 %}
+<section class="lista">
+  <h2 class="eixo-titulo">{{ eixo }}</h2>
+  {% for p in ps %}{% include item.html p=p %}{% endfor %}
+</section>
+{% endif %}
+{% endfor %}
+{% if site.posts.size == 0 %}<p class="vazio">Os primeiros textos chegam em breve.</p>{% endif %}
