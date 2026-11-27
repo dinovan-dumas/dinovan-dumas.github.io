@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% assign ps = site.posts | where: "eixo", page.eixo %}
+<div class="grade-pagina">
+  <main class="principal">
+    <header class="titulo-secao"><p>Eixo</p><h1>{{ page.eixo }}</h1></header>
+    {% if ps.size > 0 %}<div class="cards">{% for p in ps %}{% include item.html p=p %}{% endfor %}</div>
+    {% else %}<p class="vazio">Ainda não há textos neste eixo.</p>{% endif %}
+  </main>
+  {% include lateral.html %}
+</div>

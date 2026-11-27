@@ -7,24 +7,35 @@
 {% feed_meta %}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Jost:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23fcfbf8'/><path d='M8 22h16M8 10h16' stroke='%232b6f8e' stroke-width='2'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2317556b'/><circle cx='22' cy='11' r='5' fill='%23f2b84b'/><path d='M4 22q6-6 12 0t12 0' stroke='%23fff' stroke-width='2.5' fill='none'/></svg>">
 </head>
-<body>
-<header class="topo">
-  <a class="marca" href="{{ '/' | relative_url }}">A Outra Margem</a>
-  <nav>
-    <a href="{{ '/textos/' | relative_url }}">Textos</a>
-    <a href="{{ '/sobre/' | relative_url }}">Sobre</a>
-  </nav>
+<body id="topo">
+<svg width="0" height="0" style="position:absolute"><defs><pattern id="calcadao" width="60" height="24" patternUnits="userSpaceOnUse"><rect width="60" height="24" fill="#f4ece0"/><path d="M0 6Q15-6 30 6T60 6M0 18Q15 6 30 18T60 18" stroke="#1a2630" stroke-width="6" fill="none"/></pattern></defs></svg>
+<header class="masthead">
+  {% include cena.html lado="esq" %}
+  <a class="logo" href="{{ '/' | relative_url }}">
+    <span class="logo-a">A Outra</span>
+    <span class="logo-b">Margem</span>
+    <span class="logo-c">a coluna de Dinovan Dumas</span>
+  </a>
+  {% include cena.html lado="dir" %}
 </header>
-<main>
+<div class="faixa"></div>
+<nav class="menu">
+  <a href="{{ '/' | relative_url }}">Início</a>
+  {% for eixo in site.eixos %}{% assign s = eixo | slugify %}<a href="{{ '/eixo/' | append: s | append: '/' | relative_url }}">{{ eixo }}</a>{% endfor %}
+  <a href="{{ '/sobre/' | relative_url }}">Sobre</a>
+</nav>
 {{ content }}
-</main>
 <footer class="rodape">
-  <span>© {{ site.time | date: "%Y" }} Dinovan Dumas</span>
-  <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+  <div class="faixa"></div>
+  <div class="rodape-in">
+    <span class="rodape-logo">A Outra Margem</span>
+    <span>© {{ site.time | date: "%Y" }} Dinovan Dumas · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></span>
+  </div>
 </footer>
+<a class="volta" href="#topo">De volta ao topo</a>
 </body>
 </html>

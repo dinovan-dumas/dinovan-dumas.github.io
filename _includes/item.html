@@ -1,5 +1,11 @@
-<a class="item" href="{{ include.p.url | relative_url }}">
-  <span class="item-meta">{% if include.p.eixo %}{{ include.p.eixo }} · {% endif %}{% include data.html d=include.p.date %}</span>
-  <span class="item-titulo">{{ include.p.title }}</span>
-  <span class="item-resumo">{% if include.p.resumo %}{{ include.p.resumo }}{% else %}{{ include.p.excerpt | strip_html | truncatewords: 32 }}{% endif %}</span>
-</a>
+{%- assign p = include.p -%}
+{%- assign slug = p.eixo | slugify -%}
+<article class="card">
+  <a class="card-img {% unless p.imagem %}sem e-{{ slug }}{% endunless %}" href="{{ p.url | relative_url }}" tabindex="-1">
+    {% if p.imagem %}<img src="{{ p.imagem | relative_url }}" alt="" loading="lazy">{% else %}<span>{{ p.eixo | default: "A Outra Margem" }}</span>{% endif %}
+  </a>
+  <p class="card-meta">{% if p.eixo %}<a href="{{ '/eixo/' | append: slug | append: '/' | relative_url }}">{{ p.eixo }}</a><span class="traco"></span>{% endif %}{% include data.html d=p.date %}</p>
+  <h2 class="card-titulo"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
+  <p class="card-resumo">{% if p.resumo %}{{ p.resumo }}{% else %}{{ p.excerpt | strip_html | truncatewords: 40 }}{% endif %}</p>
+  <a class="ler-mais" href="{{ p.url | relative_url }}">Ler mais</a>
+</article>
