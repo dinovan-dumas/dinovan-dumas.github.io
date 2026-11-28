@@ -1,8 +1,8 @@
 <aside class="lateral">
   <section class="bloco">
     <h3>Sobre</h3>
-    {% if site.foto %}<img class="foto" src="{{ site.foto | relative_url }}" alt="Dinovan Dumas">{% else %}<div class="foto monograma"><span>DD</span></div>{% endif %}
-    <p class="bio">Advogado e sócio do MFBD Advogados. Escreve sobre direito, sociedade, gestão e os bastidores de mais de duas décadas de advocacia, sempre olhando da outra margem.</p>
+    {% if site.data.site.foto %}<img class="foto" src="{{ site.data.site.foto | relative_url }}" alt="Dinovan Dumas">{% else %}<div class="foto monograma"><span>DD</span></div>{% endif %}
+    <p class="bio">{{ site.data.site.bio }}</p>
     <a class="ler-mais" href="{{ '/sobre/' | relative_url }}">Conheça</a>
   </section>
   <section class="bloco">
@@ -15,7 +15,7 @@
   </section>
   <section class="bloco">
     <h3>Acompanhe</h3>
-    <p class="bio">Receba os textos novos no seu leitor de notícias.</p>
+    <p class="bio">{{ site.data.site.rss_chamada }}</p>
     <a class="botao" href="{{ '/feed.xml' | relative_url }}">Assinar por RSS</a>
   </section>
 </aside>

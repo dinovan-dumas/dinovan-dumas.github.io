@@ -31,3 +31,12 @@ content:
       - { name: title, type: string, hidden: true, default: Sobre }
       - { name: permalink, type: string, hidden: true, default: /sobre/ }
       - { name: body, label: Texto, type: rich-text }
+  - name: lateral
+    label: Foto e textos da lateral
+    type: file
+    path: _data/site.yml
+    format: yaml
+    fields:
+      - { name: foto, label: Sua foto (lateral do blog), type: image }
+      - { name: bio, label: Texto curto sobre você, type: text }
+      - { name: rss_chamada, label: Frase do botão de assinatura (RSS), type: text }
