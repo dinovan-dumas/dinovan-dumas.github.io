@@ -19,7 +19,7 @@
 <div class="faixa"></div>
 <nav class="menu">
   <a href="{{ '/' | relative_url }}">Início</a>
-  {% for eixo in site.eixos %}{% assign s = eixo | slugify %}<a href="{{ '/eixo/' | append: s | append: '/' | relative_url }}">{{ eixo }}</a>{% endfor %}
+  {% for eixo in site.eixos %}{% assign s = eixo | slugify: "latin" %}<a href="{{ '/eixo/' | append: s | append: '/' | relative_url }}">{{ eixo }}</a>{% endfor %}
   <a href="{{ '/sobre/' | relative_url }}">Sobre</a>
 </nav>
 {{ content }}

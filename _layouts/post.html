@@ -5,7 +5,7 @@ layout: default
 <main class="principal">
 <article class="texto">
   <header>
-    {% if page.eixo %}{% assign s = page.eixo | slugify %}<p class="card-meta"><a href="{{ '/eixo/' | append: s | append: '/' | relative_url }}">{{ page.eixo }}</a><span class="traco"></span>{% include data.html d=page.date %}</p>{% endif %}
+    {% if page.eixo %}{% assign s = page.eixo | slugify: "latin" %}<p class="card-meta"><a href="{{ '/eixo/' | append: s | append: '/' | relative_url }}">{{ page.eixo }}</a><span class="traco"></span>{% include data.html d=page.date %}</p>{% endif %}
     <h1>{{ page.title }}</h1>
     {% if page.subtitulo %}<p class="subtitulo">{{ page.subtitulo }}</p>{% endif %}
     <p class="meta">Por Dinovan Dumas · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min de leitura</p>

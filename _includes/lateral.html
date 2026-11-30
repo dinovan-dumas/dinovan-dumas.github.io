@@ -8,7 +8,7 @@
   <section class="bloco">
     <h3>Eixos</h3>
     <ul class="eixos">
-    {% for eixo in site.eixos %}{% assign n = site.posts | where: "eixo", eixo | size %}{% assign s = eixo | slugify %}
+    {% for eixo in site.eixos %}{% assign n = site.posts | where: "eixo", eixo | size %}{% assign s = eixo | slugify: "latin" %}
       <li><a href="{{ '/eixo/' | append: s | append: '/' | relative_url }}"><i class="e-{{ s }}"></i>{{ eixo }}<span>{{ n }}</span></a></li>
     {% endfor %}
     </ul>

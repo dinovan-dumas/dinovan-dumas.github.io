@@ -1,5 +1,5 @@
 {%- assign p = include.p -%}
-{%- assign slug = p.eixo | slugify -%}
+{%- assign slug = p.eixo | slugify: "latin" -%}
 <article class="card">
   <a class="card-img {% unless p.imagem %}sem e-{{ slug }}{% endunless %}" href="{{ p.url | relative_url }}" tabindex="-1">
     {% if p.imagem %}<img src="{{ p.imagem | relative_url }}" alt="" loading="lazy">{% else %}<span>{{ p.eixo | default: "A Outra Margem" }}</span>{% endif %}
